@@ -36,7 +36,7 @@
         
         {/* Global Header sits here, above everything */}
         <header className="global-header">
-           <h1>HOTEL MANAGEMENT SYSTEM</h1>
+           <h1>MODERN HOTEL MANAGEMENT SYSTEM</h1>
 
         </header>
 
